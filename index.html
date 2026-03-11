@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jacky - Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 语言切换 -->
+    <div class="language-switch">
+        <button class="lang-btn active" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="en">English</button>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-brand">Jacky</div>
+        <div class="nav-links">
+            <a href="#about" data-i18n="nav.about">关于我</a>
+            <a href="#timeline" data-i18n="nav.timeline">动态</a>
+            <a href="#gallery" data-i18n="nav.gallery">相册</a>
+            <a href="#works" data-i18n="nav.works">作品</a>
+            <a href="#guestbook" data-i18n="nav.guestbook">留言板</a>
+        </div>
+        <div class="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- 头部封面 -->
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="avatar-wrapper">
+                <div class="avatar">
+                    <img src="https://api.dicebear.com/7.x/thumbs/svg?seed=Jacky&backgroundColor=c0aede&accessories=prescriptionGlasses" alt="Jacky Avatar">
+                </div>
+                <div class="avatar-status"></div>
+            </div>
+            <h1 class="hero-name">Jacky</h1>
+            <p class="hero-title" data-i18n="hero.title">顺德编程猫 · 热爱编程与生活</p>
+            <div class="hero-social">
+                <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- 关于我 -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.title">关于我</h2>
+            <div class="about-card">
+                <div class="about-content">
+                    <p data-i18n="about.intro">大家好，我是 Jacky！我是一名热爱编程和生活的程序员，目前在顺德从事编程教育工作。我相信技术可以改变世界，也热爱分享知识和帮助他人成长。</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span data-i18n="about.location">中国·顺德</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-briefcase"></i>
+                            <span data-i18n="about.work">编程教育</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-heart"></i>
+                            <span data-i18n="about.interests">编程、阅读、摄影</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-section">
+                    <h3 data-i18n="about.skills">技能</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Scratch</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 时间线/动态 -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="timeline.title">我的动态</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <span class="date">2026-03-10</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="card-header">
+                            <div class="card-avatar"><img src="https://api.dicebear.com/7.x/thumbs/svg?seed=Jacky&backgroundColor=c0aede&accessories=prescriptionGlasses" alt="Jacky"></div>
+                            <div class="card-info">
+                                <span class="card-author">Jacky</span>
+                                <span class="card-time" data-i18n="timeline.days.2">2天前</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <p data-i18n="timeline.post1.content">今天完成了一个有趣的编程项目，学生们用 Scratch 制作了自己的小游戏，看到他们兴奋的样子，我觉得一切都值得了！</p>
+                        </div>
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&h=400&fit=crop" alt="编程项目" class="real-image">
+                        </div>
+                        <div class="card-actions">
+                            <button class="action-btn like-btn">
+                                <i class="far fa-heart"></i>
+                                <span>24</span>
+                            </button>
+                            <button class="action-btn comment-btn">
+                                <i class="far fa-comment"></i>
+                                <span>5</span>
+                            </button>
+                            <button class="action-btn share-btn">
+                                <i class="far fa-share-square"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <span class="date">2026-03-05</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="card-header">
+                            <div class="card-avatar"><img src="https://api.dicebear.com/7.x/thumbs/svg?seed=Jacky&backgroundColor=c0aede&accessories=prescriptionGlasses" alt="Jacky"></div>
+                            <div class="card-info">
+                                <span class="card-author">Jacky</span>
+                                <span class="card-time" data-i18n="timeline.days.7">7天前</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <p data-i18n="timeline.post2.content">周末去了顺德的一个小镇采风，品尝了当地的双皮奶，真是太美味了！生活不止有代码，还有美食和远方。</p>
+                        </div>
+                        <div class="card-gallery">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=400&h=300&fit=crop" alt="美食" class="real-image small">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" alt="风景" class="real-image small">
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="action-btn like-btn liked">
+                                <i class="fas fa-heart"></i>
+                                <span>56</span>
+                            </button>
+                            <button class="action-btn comment-btn">
+                                <i class="far fa-comment"></i>
+                                <span>12</span>
+                            </button>
+                            <button class="action-btn share-btn">
+                                <i class="far fa-share-square"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">
+                        <span class="date">2026-02-28</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="card-header">
+                            <div class="card-avatar"><img src="https://api.dicebear.com/7.x/thumbs/svg?seed=Jacky&backgroundColor=c0aede&accessories=prescriptionGlasses" alt="Jacky"></div>
+                            <div class="card-info">
+                                <span class="card-author">Jacky</span>
+                                <span class="card-time" data-i18n="timeline.days.12">12天前</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <p data-i18n="timeline.post3.content">开始学习一门新技术——React Native，计划开发一个移动端应用。学习新东西总能给我带来成就感！</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="action-btn like-btn">
+                                <i class="far fa-heart"></i>
+                                <span>38</span>
+                            </button>
+                            <button class="action-btn comment-btn">
+                                <i class="far fa-comment"></i>
+                                <span>8</span>
+                            </button>
+                            <button class="action-btn share-btn">
+                                <i class="far fa-share-square"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 相册 -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="gallery.title">我的相册</h2>
+            <div class="gallery-grid">
+                <div class="gallery-card large">
+                    <img src="https://images.unsplash.com/photo-1537531383496-f4749b8032cf?w=800&h=600&fit=crop" alt="顺德风景" class="gallery-image">
+                    <div class="gallery-overlay"><span data-i18n="gallery.photo1">顺德风景</span></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop" alt="工作日常" class="gallery-image">
+                    <div class="gallery-overlay"><span data-i18n="gallery.photo2">工作日常</span></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&h=300&fit=crop" alt="教学时光" class="gallery-image">
+                    <div class="gallery-overlay"><span data-i18n="gallery.photo3">教学时光</span></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="咖啡与代码" class="gallery-image">
+                    <div class="gallery-overlay"><span data-i18n="gallery.photo4">咖啡与代码</span></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=300&fit=crop" alt="阅读角落" class="gallery-image">
+                    <div class="gallery-overlay"><span data-i18n="gallery.photo5">阅读角落</span></div>
+                </div>
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400&h=300&fit=crop" alt="游戏时光" class="gallery-image">
+                    <div class="gallery-overlay"><span data-i18n="gallery.photo6">游戏时光</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section id="works" class="section works-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="works.title">我的作品</h2>
+            <div class="works-grid">
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop" alt="智能聊天机器人" class="work-img">
+                        <div class="work-overlay">
+                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="work-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3 data-i18n="works.project1.title">智能聊天机器人</h3>
+                        <p data-i18n="works.project1.desc">基于 Python 的智能对话系统，支持自然语言处理</p>
+                        <div class="work-tags">
+                            <span>Python</span>
+                            <span>NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&h=400&fit=crop" alt="Scratch 游戏合集" class="work-img">
+                        <div class="work-overlay">
+                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="work-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3 data-i18n="works.project2.title">Scratch 游戏合集</h3>
+                        <p data-i18n="works.project2.desc">为学生设计的教学游戏项目，寓教于乐</p>
+                        <div class="work-tags">
+                            <span>Scratch</span>
+                            <span>Game</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="数据可视化平台" class="work-img">
+                        <div class="work-overlay">
+                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="work-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3 data-i18n="works.project3.title">数据可视化平台</h3>
+                        <p data-i18n="works.project3.desc">交互式数据展示平台，支持多种图表类型</p>
+                        <div class="work-tags">
+                            <span>JavaScript</span>
+                            <span>D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 留言板 -->
+    <section id="guestbook" class="section guestbook-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="guestbook.title">留言板</h2>
+            <div class="guestbook-container">
+                <form class="message-form" id="messageForm">
+                    <div class="form-group">
+                        <input type="text" id="guestName" placeholder=" " required>
+                        <label for="guestName" data-i18n="guestbook.form.name">你的名字</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="guestMessage" rows="4" placeholder=" " required></textarea>
+                        <label for="guestMessage" data-i18n="guestbook.form.message">写下你想说的话...</label>
+                    </div>
+                    <button type="submit" class="submit-btn" data-i18n="guestbook.form.submit">发送留言</button>
+                </form>
+
+                <div class="messages-list" id="messagesList">
+                    <div class="message-card">
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="message-author">小明</span>
+                                <span class="message-date">2026-03-08</span>
+                            </div>
+                            <p class="message-text" data-i18n="guestbook.messages.msg1">Jacky 老师真的很棒！跟着他学到了很多编程知识。</p>
+                        </div>
+                    </div>
+                    <div class="message-card">
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="message-author">Alice</span>
+                                <span class="message-date">2026-03-05</span>
+                            </div>
+                            <p class="message-text" data-i18n="guestbook.messages.msg2">Great website! Love your projects and teaching style.</p>
+                        </div>
+                    </div>
+                    <div class="message-card">
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="message-author">编程爱好者</span>
+                                <span class="message-date">2026-02-28</span>
+                            </div>
+                            <p class="message-text" data-i18n="guestbook.messages.msg3">网站做得很有创意，期待更多作品分享！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Jacky</h3>
+                    <p data-i18n="footer.tagline">热爱编程，热爱生活</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about" data-i18n="nav.about">关于我</a>
+                    <a href="#timeline" data-i18n="nav.timeline">动态</a>
+                    <a href="#gallery" data-i18n="nav.gallery">相册</a>
+                    <a href="#works" data-i18n="nav.works">作品</a>
+                    <a href="#guestbook" data-i18n="nav.guestbook">留言板</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-weibo"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Jacky. <span data-i18n="footer.rights">All Rights Reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
